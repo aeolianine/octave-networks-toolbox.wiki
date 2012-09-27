@@ -56,4 +56,11 @@ Functions currently available:
 
 ***
 
+[degrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/degrees.m)<br>
+[rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m)<br>
+[rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m)<br>
+[rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m)<br>
+
+***
+
 For more detail see [Functions Manual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/functions_manual.pdf).
