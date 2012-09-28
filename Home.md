@@ -60,6 +60,13 @@ Functions currently available:
 [rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m)<br>
 [rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m)<br>
 [rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m)<br>
+[aveNeighborDeg](https://github.com/aeolianine/octave-networks-toolbox/blob/master/aveNeighborDeg.m)<br>
+[closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m)<br>
+[nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m)<br>
+
+***
+
+[simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m)<br>
 
 ***
 
