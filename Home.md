@@ -67,6 +67,10 @@ Functions currently available:
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m)<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m)<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m)<br>
+[weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m)<br>
+[pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m)<br>
+[richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m)<br>
+[sMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m)<br>
 
 ***
 
