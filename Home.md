@@ -52,6 +52,8 @@ Functions currently available:
 [inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m)<br>
 [adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m)<br>
 [edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m)<br>
+[symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m)<br>
+[symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m)<br>
 [addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m)<br>
 
 ***
