@@ -63,6 +63,8 @@ Functions currently available:
 [rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m)<br>
 [rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m)<br>
 [aveNeighborDeg](https://github.com/aeolianine/octave-networks-toolbox/blob/master/aveNeighborDeg.m)<br>
+[sortNodesBySumNeighborDegrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesBySumNeighborDegrees.m)<br>
+[sortNodesByMaxNeighborDegrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesByMaxNeighborDegrees.m)<br>
 [closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m)<br>
 [nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m)<br>
 [nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m)<br>
