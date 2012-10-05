@@ -79,6 +79,15 @@ Functions currently available:
 ***
 
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m)<br>
+[dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m)<br>
+
+***
+
+[numConnTriples](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnTriples.m)<br>
+[numLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numLoops.m)<br>
+[loops3](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops3.m)<br>
+[loops4](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops4.m)<br>
+[numStarMotifs](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numStarMotifs.m)<br>
 
 ***
 
