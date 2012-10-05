@@ -80,6 +80,7 @@ Functions currently available:
 
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m)<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m)<br>
+[shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m)<br>
 
 ***
 
