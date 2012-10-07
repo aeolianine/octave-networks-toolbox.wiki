@@ -81,6 +81,10 @@ Functions currently available:
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m)<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m)<br>
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m)<br>
+[minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m)<br>
+[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m)<br>
+[kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m)<br>
+[kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m)<br>
 
 ***
 
