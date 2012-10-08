@@ -85,6 +85,9 @@ Functions currently available:
 [BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m)<br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m)<br>
 [kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m)<br>
+[diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m)<br>
+[avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m)<br>
+[smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m)<br>
 
 ***
 
