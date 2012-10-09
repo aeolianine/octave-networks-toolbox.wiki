@@ -88,6 +88,9 @@ Functions currently available:
 [diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m)<br>
 [avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m)<br>
 [smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m)<br>
+[vertexEccentricity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/vertexEccentricity.m)<br>
+[graphRadius](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphRadius.m)<br>
+[distanceDistribution](https://github.com/aeolianine/octave-networks-toolbox/blob/master/distanceDistribution.m)<br>
 
 ***
 
