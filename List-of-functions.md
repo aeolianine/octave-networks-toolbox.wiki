@@ -1,3 +1,6 @@
+
+<h3>Basic routines</h3>
+
 [getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m)<br>
 [getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m)<br>
 [numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m)<br>
@@ -15,7 +18,7 @@
 [leafNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafNodes.m)<br>
 [leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m)<br>
 
-***
+<h3>Diagnostic routines</h3>
 
 [isSimple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSimple.m)<br>
 [isDirected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isDirected.m)<br>
@@ -29,7 +32,7 @@
 [isGraphic](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isGraphic.m)<br>
 [isBipartite](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isBipartite.m)<br>
 
-***
+<h3>Conversion routines</h3>
 
 [adj2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2adjL.m)<br>
 [adjL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2adj.m)<br>
@@ -48,7 +51,7 @@
 [symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m)<br>
 [addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m)<br>
 
-***
+<h3>Centralities</h3>
 
 [degrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/degrees.m)<br>
 [rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m)<br>
@@ -68,7 +71,7 @@
 [richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m)<br>
 [sMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m)<br>
 
-***
+<h3>Distances</h3>
 
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m)<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m)<br>
@@ -84,7 +87,7 @@
 [graphRadius](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphRadius.m)<br>
 [distanceDistribution](https://github.com/aeolianine/octave-networks-toolbox/blob/master/distanceDistribution.m)<br>
 
-***
+<h3>Simple motif routines</h3>
 
 [numConnTriples](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnTriples.m)<br>
 [numLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numLoops.m)<br>
@@ -92,7 +95,7 @@
 [loops4](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops4.m)<br>
 [numStarMotifs](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numStarMotifs.m)<br>
 
-***
+<h3>Spectral properties</h3>
 
 [laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m)<br>
 [graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m)<br>
@@ -101,6 +104,7 @@
 [graphEnergy](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphEnergy.m)<br>
 
 
-***
+<h3>Modularity routines</h3>
 
-[simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m)<br>
+[simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m): simple graph partitioning by sorting of the Fiedler vector;<br>
+[newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
