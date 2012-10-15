@@ -1,4 +1,3 @@
-
 <h3>Basic routines</h3>
 
 [getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m)<br>
@@ -108,3 +107,4 @@
 
 [simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m): simple graph partitioning by sorting of the Fiedler vector;<br>
 [newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
+[newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
