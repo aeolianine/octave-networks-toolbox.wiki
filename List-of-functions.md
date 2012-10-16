@@ -96,8 +96,8 @@
 
 <h3>Spectral properties</h3>
 
-[laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m)<br>
-[graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m)<br>
+[laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m): defined as the degree matrix minus the adjacency;<br>
+[graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m): the list of eigenvalues of the Laplacian of the graph;<br>
 [algebraicConnectivity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/algebraicConnectivity.m): the second smallest eigenvalue of the Laplacian of the adjacency matrix of the graph;<br>
 [fiedlerVector](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fiedlerVector.m): the vector corresponding to the second smallest eigenvalue of the Laplacian matrix;<br>
 [graphEnergy](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphEnergy.m):  the sum of the absolute values of (the real components of) the eigenvalues of 
