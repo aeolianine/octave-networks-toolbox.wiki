@@ -111,3 +111,4 @@ the adjacency matrix;<br>
 [newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
 [newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
 [modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measures the strength of a given partition of the nodes of a graph;<br>
+[louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](\href{https://sites.google.com/site/findcommunities);<br>
