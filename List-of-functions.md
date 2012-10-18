@@ -82,9 +82,9 @@
 [diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m)<br>
 [avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m)<br>
 [smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m)<br>
-[vertexEccentricity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/vertexEccentricity.m)<br>
-[graphRadius](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphRadius.m)<br>
-[distanceDistribution](https://github.com/aeolianine/octave-networks-toolbox/blob/master/distanceDistribution.m)<br>
+[vertexEccentricity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/vertexEccentricity.m): the vertex eccentricity of a node is deﬁned as the maximum distance to any other node;<br>
+[graphRadius](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphRadius.m): the minimum vertex eccentricity;<br>
+[distanceDistribution](https://github.com/aeolianine/octave-networks-toolbox/blob/master/distanceDistribution.m): the distribution of shortest paths in the graph;<br>
 
 <h3>Simple motif routines</h3>
 
