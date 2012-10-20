@@ -79,9 +79,9 @@
 [BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m)<br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m)<br>
 [kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m)<br>
-[diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m)<br>
-[avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m)<br>
-[smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m)<br>
+[diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m): the maximum shortest path across all node pairs;<br>
+[avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m): the average shortest path;<br>
+[smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m): the number **d** at which a threshold fraction **p** of pairs of nodes are at distance at most **d**;<br>
 [vertexEccentricity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/vertexEccentricity.m): the vertex eccentricity of a node is deﬁned as the maximum distance to any other node;<br>
 [graphRadius](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphRadius.m): the minimum vertex eccentricity;<br>
 [distanceDistribution](https://github.com/aeolianine/octave-networks-toolbox/blob/master/distanceDistribution.m): the distribution of shortest paths in the graph;<br>
