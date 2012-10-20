@@ -112,3 +112,7 @@ the adjacency matrix;<br>
 [newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
 [modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measures the strength of a given partition of the nodes of a graph;<br>
 [louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
+
+<h3>Graph construction models</h3>
+[randomGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): the classic Erdős–Rényi model;<br>
+
