@@ -115,4 +115,5 @@ the adjacency matrix;<br>
 
 <h3>Graph construction models</h3>
 [randomGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): the classic Erdős–Rényi model;<br>
-
+[randomDirectedGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomDirectedGraph.m): creates a random directed graph;<br>
+[graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): constructs a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
