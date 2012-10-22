@@ -77,8 +77,8 @@
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m)<br>
 [minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m)<br>
 [BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m)<br>
-[kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m)<br>
-[kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m)<br>
+[kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m): nodes exactly **k** links away from a given node (not necessarily along the shortest path)<br>
+[kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m): nodes that are minimum **k** links away from a given node;<br>
 [diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m): the maximum shortest path across all node pairs;<br>
 [avePathLength](https://github.com/aeolianine/octave-networks-toolbox/blob/master/avePathLength.m): the average shortest path;<br>
 [smoothDiameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/smoothDiameter.m): the number **d** at which a threshold fraction **p** of pairs of nodes are at distance at most **d**;<br>
