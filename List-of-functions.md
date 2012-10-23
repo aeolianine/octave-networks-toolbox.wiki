@@ -68,9 +68,9 @@
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m)<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m)<br>
 [weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m)<br>
-[pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m)<br>
-[richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m)<br>
-[sMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m)<br>
+[pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m): Pearson degree correlation;<br>
+[richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m): the density of links among nodes with nodal degree **k** or higher;<br>
+[sMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m): the sum of products of nodal degrees across all edges;<br>
 
 <h3>Distances</h3>
 
