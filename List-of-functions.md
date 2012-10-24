@@ -4,7 +4,7 @@
 [getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m): returns the list of edges for varying graph representations;<br>
 [numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of vertices/nodes in the network;<br>
 [numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of edges/links in the network;<br>
-[linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m)<br>
+[linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m): the density of links, i.e. the number of links divided by the number of node pairs;<br>
 [selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m)<br>
 [multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m)<br>
 [averageDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/averageDegree.m)<br>
