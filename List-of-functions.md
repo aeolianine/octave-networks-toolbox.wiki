@@ -67,8 +67,8 @@
 [nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m)<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m)<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m)<br>
-[clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m)<br>
-[weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m)<br>
+[clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): two definitions of clustering coefficient implemented;<br>
+[weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m): clustering coefficient for weighted graphs;<br>
 [pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m): Pearson degree correlation;<br>
 [richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m): the density of links among nodes with nodal degree **k** or higher;<br>
 [sMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m): the sum of products of nodal degrees across all edges;<br>
