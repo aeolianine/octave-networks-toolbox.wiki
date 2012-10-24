@@ -7,10 +7,11 @@
 [linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m): the density of links, i.e. the number of links divided by the number of node pairs;<br>
 [selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m): number of edges that start and end at the same node;<br>
 [multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m): number of edges that share origin and destination nodes with another edge; <br>
-[averageDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/averageDegree.m)<br>
-[numConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnComp.m)<br>[findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m)<br>
-[giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m)<br>
-[tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m)<br>
+[averageDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/averageDegree.m): the average number of links per node;<br>
+[numConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnComp.m): find the number of connected components;<br>
+[findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m): find the connected components in an undirected graph;<br>
+[giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m): the largest connected component in a graph;<br>
+[tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m): finds the strongly connected components in a directed graph;<br>
 [graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m)<br>
 [graphDual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphDual.m)<br>
 [subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m)<br>
