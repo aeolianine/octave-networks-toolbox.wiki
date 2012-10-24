@@ -5,8 +5,8 @@
 [numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of vertices/nodes in the network;<br>
 [numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of edges/links in the network;<br>
 [linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m): the density of links, i.e. the number of links divided by the number of node pairs;<br>
-[selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m)<br>
-[multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m)<br>
+[selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m): number of edges that start and end at the same node;<br>
+[multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m): number of edges that share origin and destination nodes with another edge; <br>
 [averageDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/averageDegree.m)<br>
 [numConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnComp.m)<br>[findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m)<br>
 [giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m)<br>
