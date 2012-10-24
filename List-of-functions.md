@@ -1,9 +1,9 @@
 <h3>Basic routines</h3>
 
-[getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m)<br>
-[getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m)<br>
-[numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m)<br>
-[numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m)<br>
+[getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m): returns the list of nodes for varying graph representations;<br>
+[getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m): returns the list of edges for varying graph representations;<br>
+[numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of vertices/nodes in the network;<br>
+[numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of edges/links in the network;<br>
 [linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m)<br>
 [selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m)<br>
 [multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m)<br>
