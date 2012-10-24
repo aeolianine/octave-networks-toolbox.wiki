@@ -12,13 +12,13 @@
 [findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m): find the connected components in an undirected graph;<br>
 [giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m): the largest connected component in a graph;<br>
 [tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m): finds the strongly connected components in a directed graph;<br>
-[graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m)<br>
-[graphDual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphDual.m)<br>
-[subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m)<br>
-[leafNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafNodes.m)<br>
-[leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m)<br>
-[minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m)<br>
-[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m)<br>
+[graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m): the graph which has edges where the original graph does not and vice versa;<br>
+[graphDual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphDual.m): the inverted nodes-edges graph;<br>
+[subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m): returns the adjacency matrix of a subgraph, given a subset of nodes;<br>
+[leafNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafNodes.m): nodes that are adjacent to only one other node;<br>
+[leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m): edges that are adjacent to only one other edge;<br>
+[minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m): minimum spanning tree (Prim's algorithm);<br>
+[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m): breath-first-search tree, starting at a given node;<br>
 
 <h3>Diagnostic routines</h3>
 
