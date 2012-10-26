@@ -57,6 +57,7 @@
 
 [degrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/degrees.m)<br>
 [rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m)<br>
+[rewireThisEdge](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireThisEdge.m): degree-preserving random rewiring of a given edge;<br>
 [rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m)<br>
 [rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m)<br>
 [aveNeighborDeg](https://github.com/aeolianine/octave-networks-toolbox/blob/master/aveNeighborDeg.m)<br>
