@@ -1,7 +1,7 @@
 <h3>Basic routines</h3>
 
-[getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m): returns the list of nodes for varying graph representations;<br>
-[getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m): returns the list of edges for varying graph representations;<br>
+[getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m): return the list of nodes for varying graph representations;<br>
+[getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m): return the list of edges for varying graph representations;<br>
 [numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of vertices/nodes in the network;<br>
 [numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of edges/links in the network;<br>
 [linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m): the density of links, i.e. the number of links divided by the number of node pairs;<br>
@@ -11,10 +11,10 @@
 [numConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnComp.m): find the number of connected components;<br>
 [findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m): find the connected components in an undirected graph;<br>
 [giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m): the largest connected component in a graph;<br>
-[tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m): finds the strongly connected components in a directed graph;<br>
+[tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m): find the strongly connected components in a directed graph;<br>
 [graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m): the graph which has edges where the original graph does not and vice versa;<br>
 [graphDual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphDual.m): the inverted nodes-edges graph;<br>
-[subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m): returns the adjacency matrix of a subgraph, given a subset of nodes;<br>
+[subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m): return the adjacency matrix of a subgraph, given a subset of nodes;<br>
 [leafNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafNodes.m): nodes that are adjacent to only one other node;<br>
 [leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m): edges that are adjacent to only one other edge;<br>
 [minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m): minimum spanning tree (Prim's algorithm);<br>
@@ -66,7 +66,7 @@
 [nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m)<br>
 [nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m)<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m)<br>
-[eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m)<br>
+[eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m): the eigenvector corresponding to the largest eigenvalue of the adjacency matrix;<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): two definitions of clustering coefficient implemented;<br>
 [weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m): clustering coefficient for weighted graphs;<br>
 [pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m): Pearson degree correlation;<br>
@@ -75,7 +75,7 @@
 
 <h3>Distances</h3>
 
-[simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m): computes distances from a given node to all other nodes in the graph, without remembering the paths;<br>
+[simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m): compute distances from a given node to all other nodes in the graph, without remembering the paths;<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m): Dijkstra's algorithm: returns all node pairs shortest distances, with their respective shortest paths;<br>
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): shortest path algorithm using dynamic programming; returns the minimum weight path length and the route;<br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m): nodes exactly **k** links away from a given node (not necessarily along the shortest path)<br>
@@ -111,10 +111,11 @@ the adjacency matrix;<br>
 [newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
 [newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
 [newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
-[modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measures the strength of a given partition of the nodes of a graph;<br>
+[modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measure the strength of a given partition of the nodes of a graph;<br>
 [louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
 
 <h3>Graph construction models</h3>
 [randomGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): the classic Erdős–Rényi model;<br>
-[randomDirectedGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomDirectedGraph.m): creates a random directed graph;<br>
-[graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): constructs a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
+[randomDirectedGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomDirectedGraph.m): create a random directed graph;<br>
+[graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): construct a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
+[randomGraphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraphFromDegreeSequence.m): construct a random graph, given a degree sequence;<br>
