@@ -116,6 +116,7 @@ the adjacency matrix;<br>
 [louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
 
 <h3>Graph construction models</h3>
+[canonicalNets](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): building simple graphs, such as trees and lattices;<br>
 [randomGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): the classic Erdős–Rényi model;<br>
 [randomDirectedGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomDirectedGraph.m): create a random directed graph;<br>
 [graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): construct a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
