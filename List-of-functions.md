@@ -117,6 +117,7 @@ the adjacency matrix;<br>
 
 <h3>Graph construction models</h3>
 [canonicalNets](https://github.com/aeolianine/octave-networks-toolbox/blob/master/canonicalNets.m): building simple graphs, such as trees and lattices;<br>
+[kregular](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kregular.m): build a k-regular graph, i.e. all nodes have **k** links;<br>
 [randomGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraph.m): the classic Erdős–Rényi model;<br>
 [randomDirectedGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomDirectedGraph.m): create a random directed graph;<br>
 [graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): construct a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
