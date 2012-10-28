@@ -55,17 +55,17 @@
 
 <h3>Centralities</h3>
 
-[degrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/degrees.m)<br>
-[rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m)<br>
+[degrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/degrees.m): the number of links for every vertex;<br>
+[rewire](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewire.m): degree-preserving random rewiring of edges;<br>
 [rewireThisEdge](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireThisEdge.m): degree-preserving random rewiring of a given edge;<br>
-[rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m)<br>
-[rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m)<br>
-[aveNeighborDeg](https://github.com/aeolianine/octave-networks-toolbox/blob/master/aveNeighborDeg.m)<br>
-[sortNodesBySumNeighborDegrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesBySumNeighborDegrees.m)<br>
-[sortNodesByMaxNeighborDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesByMaxNeighborDegree.m)<br>
-[closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m)<br>
-[nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m)<br>
-[nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m)<br>
+[rewireAssort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireAssort.m): degree-preserving random rewiring of edges with increasing assortativity;<br>
+[rewireDisassort](https://github.com/aeolianine/octave-networks-toolbox/blob/master/rewireDisassort.m): degree-preserving random rewiring of edges with decreasing assortativity;<br>
+[aveNeighborDeg](https://github.com/aeolianine/octave-networks-toolbox/blob/master/aveNeighborDeg.m): average neighbor degree for every vertex;<br>
+[sortNodesBySumNeighborDegrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesBySumNeighborDegrees.m): sort nodes first by degree, then by sum of the degrees of neighboring nodes;<br>
+[sortNodesByMaxNeighborDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesByMaxNeighborDegree.m): sort nodes first by degree, then by the maximum degree of neighboring nodes;<br>
+[closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m): the inverse of the sum of distances to all other nodes (for every node);<br>
+[nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m): a node metric, proportional to the number of shortest paths going through that node;<br>
+[nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m): a faster version of node betweenness;<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m): an edge metric, proportional to the number of shortest paths going through an edge;<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m): the eigenvector corresponding to the largest eigenvalue of the adjacency matrix;<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): two definitions of clustering coefficient implemented;<br>
