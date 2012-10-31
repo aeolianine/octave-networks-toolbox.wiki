@@ -23,16 +23,16 @@
 <h3>Diagnostic routines</h3>
 
 [isSimple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSimple.m): check whether a graph is simple, i.e. no self-loops, no multiple edges, undirected and unweighted;<br>
-[isDirected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isDirected.m)<br>
-[isSymmetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSymmetric.m)<br>
-[isConnected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isConnected.m)<br>
-[isWeighted](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isWeighted.m)<br>
-[isRegular](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isRegular.m)<br>
-[isComplete](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isComplete.m)<br>
-[isEulerian](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isEulerian.m)<br>
-[isTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isTree.m)<br>
-[isGraphic](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isGraphic.m)<br>
-[isBipartite](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isBipartite.m)<br>
+[isDirected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isDirected.m): check whether a graph is directed;<br>
+[isSymmetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSymmetric.m): check whether a matrix is symmetric;<br>
+[isConnected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isConnected.m): check whether a graph is connected, i.e. there is a path from any node to any other node;<br>
+[isWeighted](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isWeighted.m): check whether a graph has weighted links;<br>
+[isRegular](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isRegular.m): check whether a graph is regular, i.e. every node has the same degree;<br>
+[isComplete](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isComplete.m): check whether a graph is complete, i.e. every node has degree **n-1**;<br>
+[isEulerian](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isEulerian.m): check whether a graph is Eulerian;<br>
+[isTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isTree.m): check whether a graph is a tree;<br>
+[isGraphic](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isGraphic.m): check whether a sequence of integers is graphic;<br>
+[isBipartite](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isBipartite.m): check whether a graph is bipartite;<br>
 
 <h3>Conversion routines</h3>
 
