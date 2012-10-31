@@ -22,7 +22,7 @@
 
 <h3>Diagnostic routines</h3>
 
-[isSimple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSimple.m)<br>
+[isSimple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSimple.m): check whether a graph is simple, i.e. no self-loops, no multiple edges, undirected and unweighted;<br>
 [isDirected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isDirected.m)<br>
 [isSymmetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isSymmetric.m)<br>
 [isConnected](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isConnected.m)<br>
