@@ -123,6 +123,7 @@ the adjacency matrix;<br>
 [graphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphFromDegreeSequence.m): construct a graph, given a degree sequence deterministically (the Havel-Hakimi algorithm);<br>
 [randomGraphFromDegreeSequence](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraphFromDegreeSequence.m): construct a random graph, given a degree sequence;<br>
 [randomGraphDegreeDist](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomGraphDegreeDist.m): construct a random graph, given a degree distribution;<br>
+[randomModularGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/randomModularGraph.m): a random graph with prescribed number of modules and different density of links within and between modules;<br>
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
