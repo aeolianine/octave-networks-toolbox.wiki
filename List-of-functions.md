@@ -40,8 +40,8 @@
 [adjL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2adj.m): convert an adjacency list to an adjacency matrix;<br>
 [adj2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2edgeL.m): convert an adjacency matrix to an edge list;<br>
 [edgeL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adj.m): convert edge list to adjacency matrix;<br>
-[adj2inc](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2inc.m)<br>
-[inc2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2adj.m)<br>
+[adj2inc](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2inc.m): convert an adjacency matrix to an incidence matrix;<br>
+[inc2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2adj.m): convert an incidence matrix to an adjacency matrix;<br>
 [adj2str](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2str.m)<br>
 [str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m)<br>
 [adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m)<br>
