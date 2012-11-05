@@ -45,9 +45,9 @@
 [adj2str](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2str.m): convert an adjacency matrix to a string (text) graph representation;<br>
 [str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m): convert
 a string (text) graph representation to an adjacency matrix;<br>
-[adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m)<br>
-[edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m)<br>
-[inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m)<br>
+[adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m): convert an adjacency list to an edge list;<br>
+[edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m): convert an edge list to an adjacency list;<br>
+[inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m): convert an incidence matrix to an edge list;<br>
 [adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m)<br>
 [edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m)<br>
 [symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m)<br>
