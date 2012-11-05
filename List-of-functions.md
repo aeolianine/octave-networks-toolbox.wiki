@@ -48,11 +48,11 @@ a string (text) graph representation to an adjacency matrix;<br>
 [adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m): convert an adjacency list to an edge list;<br>
 [edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m): convert an edge list to an adjacency list;<br>
 [inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m): convert an incidence matrix to an edge list;<br>
-[adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m)<br>
-[edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m)<br>
-[symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m)<br>
-[symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m)<br>
-[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m)<br>
+[adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general adjacency matrix;<br>
+[edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general edge list;<br>
+[symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m): symmetrize a square matrix;<br>
+[symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m): symmetrize an edge list;<br>
+[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m): adding edges that occur multiple times in an edge list; summing weights;<br>
 
 <h3>Centralities</h3>
 
