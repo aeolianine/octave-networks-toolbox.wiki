@@ -128,6 +128,9 @@ the adjacency matrix;<br>
 [buildSmaxGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/buildSmaxGraph.m): construct the graph with the maximum possible [s-metric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sMetric.m), given the degree sequence;<br>
 [PriceModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/PriceModel.m): the Price citations growth model;<br>
 [preferentialAttachment](https://github.com/aeolianine/octave-networks-toolbox/blob/master/preferentialAttachment.m): the preferential attachment growth model;<br>
+[exponentialGrowthModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/exponentialGrowthModel.m): build a graph with an exponential degree distribution;<br>
+[masterEquation](https://github.com/aeolianine/octave-networks-toolbox/blob/master/masterEquation.m): a generalized network growth model, based on the in-degree distribution;<br>
+[newmanGastner](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGastner.m): a spatial distribution growth model;<br>
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
