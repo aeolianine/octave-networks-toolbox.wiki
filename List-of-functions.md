@@ -131,6 +131,8 @@ the adjacency matrix;<br>
 [exponentialGrowthModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/exponentialGrowthModel.m): build a graph with an exponential degree distribution;<br>
 [masterEquation](https://github.com/aeolianine/octave-networks-toolbox/blob/master/masterEquation.m): a generalized network growth model, based on the in-degree distribution;<br>
 [newmanGastner](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGastner.m): a spatial distribution growth model;<br>
+[fabrikantModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fabrikantModel.m): yet another spatial distribution growth model;<br>
+
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
