@@ -132,7 +132,10 @@ the adjacency matrix;<br>
 [masterEquation](https://github.com/aeolianine/octave-networks-toolbox/blob/master/masterEquation.m): a generalized network growth model, based on the in-degree distribution;<br>
 [newmanGastner](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGastner.m): a spatial distribution growth model;<br>
 [fabrikantModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fabrikantModel.m): yet another spatial distribution growth model;<br>
+[DoddsWattsSabel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/DoddsWattsSabel.m): building randomized hierarchies;<br>
 
+<h3>Visualizing graphs</h3>
+[pdfCdfRank](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pdfCdfRank.m): frequency, cumulative density and rank distributions of a sequence of numbers;
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
