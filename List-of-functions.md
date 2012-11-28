@@ -134,6 +134,7 @@ the adjacency matrix;<br>
 [fabrikantModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fabrikantModel.m): yet another spatial distribution growth model;<br>
 [DoddsWattsSabel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/DoddsWattsSabel.m): building randomized hierarchies;<br>
 [nestedHierarchiesModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nestedHierarchiesModel.m): building nested random hierarchies;<br>
+[forestFireModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/forestFireModel.m): forest fire graph model by [Leskovec et al](http://arxiv.org/abs/physics/0603229);<br>
 
 <h3>Visualizing graphs</h3>
 [pdfCdfRank](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pdfCdfRank.m): frequency, cumulative density and rank distributions of a sequence of numbers; <br>
