@@ -139,6 +139,8 @@ the adjacency matrix;<br>
 <h3>Visualizing graphs</h3>
 [pdfCdfRank](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pdfCdfRank.m): frequency, cumulative density and rank distributions of a sequence of numbers; <br>
 [dotMatrixPlot](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dotMatrixPlot.m): matrix sparsity plots with different node orderings; <br>
+[drawCircGraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/drawCircGraph.m): circular visual representation of a graph with nodes ordered by degree; <br>
+
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
