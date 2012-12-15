@@ -97,7 +97,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [loops4](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops4.m): return all 4-tuples of nodes that form cycles of size 4;<br>
 [numStarMotifs](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numStarMotifs.m): number of k-tuples that form a “star” subgraph, i.e. a hub node with (k−1) spokes;<br>
 
-<h3>Spectral properties</h3>
+<h3>Linear algebra functions</h3>
 
 [laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m): defined as the degree matrix minus the adjacency;<br>
 [graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m): the list of eigenvalues of the Laplacian of the graph;<br>
