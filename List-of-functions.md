@@ -65,8 +65,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [sortNodesBySumNeighborDegrees](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesBySumNeighborDegrees.m): sort nodes first by degree, then by sum of the degrees of neighboring nodes;<br>
 [sortNodesByMaxNeighborDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesByMaxNeighborDegree.m): sort nodes first by degree, then by the maximum degree of neighboring nodes;<br>
 [closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m): the inverse of the sum of distances to all other nodes (for every node);<br>
-[nodeBetweennessSlow](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessSlow.m): a node metric, proportional to the number of shortest paths going through that node;<br>
-[nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m): a faster version of node betweenness;<br>
+[nodeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweenness.m): a node metric, proportional to the number of shortest paths going through that node;<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m): an edge metric, proportional to the number of shortest paths going through an edge;<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m): the eigenvector corresponding to the largest eigenvalue of the adjacency matrix;<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): two definitions of clustering coefficient implemented;<br>
@@ -80,6 +79,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m): compute distances from a given node to all other nodes in the graph, without remembering the paths;<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m): Dijkstra's algorithm: returns all node pairs shortest distances, with their respective shortest paths;<br>
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): shortest path algorithm using dynamic programming; returns the minimum weight path length and the route;<br>
+[findAllShortestPaths](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): finding all shortest paths between two nodes, given a graph; <br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m): nodes exactly **k** links away from a given node (not necessarily along the shortest path)<br>
 [kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m): nodes that are minimum **k** links away from a given node;<br>
 [diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m): the maximum shortest path across all node pairs;<br>
