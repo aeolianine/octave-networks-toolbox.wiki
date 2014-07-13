@@ -1,3 +1,23 @@
+<h3>Graph representation</h3>
+
+[adj2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2adjL.m): convert an adjacency matrix to an adjacency list;<br>
+[adjL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2adj.m): convert an adjacency list to an adjacency matrix;<br>
+[adj2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2edgeL.m): convert an adjacency matrix to an edge list;<br>
+[edgeL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adj.m): convert edge list to adjacency matrix;<br>
+[adj2inc](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2inc.m): convert an adjacency matrix to an incidence matrix;<br>
+[inc2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2adj.m): convert an incidence matrix to an adjacency matrix;<br>
+[adj2str](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2str.m): convert an adjacency matrix to a string (text) graph representation;<br>
+[str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m): convert
+a string (text) graph representation to an adjacency matrix;<br>
+[adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m): convert an adjacency list to an edge list;<br>
+[edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m): convert an edge list to an adjacency list;<br>
+[inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m): convert an incidence matrix to an edge list;<br>
+[adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general adjacency matrix;<br>
+[edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general edge list;<br>
+[symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m): symmetrize a square matrix;<br>
+[symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m): symmetrize an edge list;<br>
+[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m): adding edges that occur multiple times in an edge list; summing weights;<br>
+
 <h3>Basic routines</h3>
 
 [getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m): return the list of nodes for varying graph representations;<br>
@@ -33,26 +53,6 @@
 [isTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isTree.m): check whether a graph is a tree;<br>
 [isGraphic](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isGraphic.m): check whether a sequence of integers is graphic;<br>
 [isBipartite](https://github.com/aeolianine/octave-networks-toolbox/blob/master/isBipartite.m): check whether a graph is bipartite;<br>
-
-<h3>Conversion routines</h3>
-
-[adj2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2adjL.m): convert an adjacency matrix to an adjacency list;<br>
-[adjL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2adj.m): convert an adjacency list to an adjacency matrix;<br>
-[adj2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2edgeL.m): convert an adjacency matrix to an edge list;<br>
-[edgeL2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adj.m): convert edge list to adjacency matrix;<br>
-[adj2inc](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2inc.m): convert an adjacency matrix to an incidence matrix;<br>
-[inc2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2adj.m): convert an incidence matrix to an adjacency matrix;<br>
-[adj2str](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2str.m): convert an adjacency matrix to a string (text) graph representation;<br>
-[str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m): convert
-a string (text) graph representation to an adjacency matrix;<br>
-[adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m): convert an adjacency list to an edge list;<br>
-[edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m): convert an edge list to an adjacency list;<br>
-[inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m): convert an incidence matrix to an edge list;<br>
-[adj2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general adjacency matrix;<br>
-[edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general edge list;<br>
-[symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m): symmetrize a square matrix;<br>
-[symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m): symmetrize an edge list;<br>
-[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m): adding edges that occur multiple times in an edge list; summing weights;<br>
 
 <h3>Centralities</h3>
 
