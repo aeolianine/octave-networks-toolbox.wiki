@@ -39,7 +39,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m): edges that are adjacent to only one other edge;<br>
 [minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m): minimum spanning tree (Prim's algorithm);<br>
 [DFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/DFS.m): depth-first-search, all shortest paths; <br>
-[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m): breath-first-search tree, starting at a given node;<br>
+[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m): breath-first-search tree, walking from a start to a target node;<br>
 
 <h3>Diagnostic routines</h3>
 
