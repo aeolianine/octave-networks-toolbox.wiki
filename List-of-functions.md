@@ -69,7 +69,8 @@ a string (text) graph representation to an adjacency matrix;<br>
 [nodeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweenness.m): a node metric, proportional to the number of shortest paths going through that node;<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m): an edge metric, proportional to the number of shortest paths going through an edge;<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m): the eigenvector corresponding to the largest eigenvalue of the adjacency matrix;<br>
-[clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): two definitions of clustering coefficient implemented;<br>
+[clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): clustering coefficient;<br>
+[transitivity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/transitivity.m): transitivity; <br>
 [weightedClustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedClustCoeff.m): clustering coefficient for weighted graphs;<br>
 [pearson](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pearson.m): Pearson degree correlation;<br>
 [richClubMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/richClubMetric.m): the density of links among nodes with nodal degree **k** or higher;<br>
