@@ -1,6 +1,6 @@
 Welcome to the octave-networks-toolbox wiki!
 
-This is a repository of functions relevant to network/graph analysis, adapted for Octave. The code currently runs on GNU Octave Version 3.4.0 with Gnuplot 4.2.5.
+This is a repository of functions relevant to network/graph analysis, adapted for Octave. The code currently runs on GNU Octave Version 3.6.4 with Gnuplot 4.6.
 
 The list of all functions currently available is [here](https://github.com/aeolianine/octave-networks-toolbox/wiki/List-of-functions).
 
