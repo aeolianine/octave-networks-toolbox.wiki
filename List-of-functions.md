@@ -100,25 +100,6 @@ a string (text) graph representation to an adjacency matrix;<br>
 [loops4](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops4.m): return all 4-tuples of nodes that form cycles of size 4;<br>
 [numStarMotifs](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numStarMotifs.m): number of k-tuples that form a “star” subgraph, i.e. a hub node with (k−1) spokes;<br>
 
-<h3>Linear algebra functions</h3>
-
-[laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m): defined as the degree matrix minus the adjacency;<br>
-[graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m): the list of eigenvalues of the Laplacian of the graph;<br>
-[algebraicConnectivity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/algebraicConnectivity.m): the second smallest eigenvalue of the Laplacian of the adjacency matrix of the graph;<br>
-[fiedlerVector](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fiedlerVector.m): the vector corresponding to the second smallest eigenvalue of the Laplacian matrix;<br>
-[graphEnergy](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphEnergy.m):  the sum of the absolute values of (the real components of) the eigenvalues of 
-the adjacency matrix;<br>
-
-
-<h3>Modularity routines</h3>
-
-[simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m): simple graph partitioning by sorting of the Fiedler vector;<br>
-[newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
-[newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
-[newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
-[modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measure the strength of a given partition of the nodes of a graph;<br>
-[louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
-
 <h3>Graph construction models</h3>
 [canonicalNets](https://github.com/aeolianine/octave-networks-toolbox/blob/master/canonicalNets.m): building simple graphs, such as trees and lattices;<br>
 [kregular](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kregular.m): build a k-regular graph, i.e. all nodes have **k** links;<br>
@@ -139,6 +120,15 @@ the adjacency matrix;<br>
 [nestedHierarchiesModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nestedHierarchiesModel.m): building nested random hierarchies;<br>
 [forestFireModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/forestFireModel.m): forest fire graph model by [Leskovec et al](http://arxiv.org/abs/physics/0603229);<br>
 
+<h3>Modularity routines</h3>
+
+[simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m): simple graph partitioning by sorting of the Fiedler vector;<br>
+[newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
+[newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
+[newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
+[modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measure the strength of a given partition of the nodes of a graph;<br>
+[louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
+
 <h3>Visualizing graphs</h3>
 [pdfCdfRank](https://github.com/aeolianine/octave-networks-toolbox/blob/master/pdfCdfRank.m): frequency, cumulative density and rank distributions of a sequence of numbers; <br>
 [dotMatrixPlot](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dotMatrixPlot.m): matrix sparsity plots with different node orderings; <br>
@@ -146,6 +136,15 @@ the adjacency matrix;<br>
 [radialPlot](https://github.com/aeolianine/octave-networks-toolbox/blob/master/radialPlot.m): plotting nodes radially out from a center/root node (best for sparse graphs) <br>
 [el2geom](https://github.com/aeolianine/octave-networks-toolbox/blob/master/el2geom.m): plot a graph given node coordinates with color-coding and thickness of edge weights<br>
 [edgeL2cyto](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2cyto.m): convert an edge list to simple [Cytoscape](http://cytoscape.org) text format;<br>
+
+<h3>Linear algebra functions</h3>
+
+[laplacianMatrix](https://github.com/aeolianine/octave-networks-toolbox/blob/master/laplacianMatrix.m): defined as the degree matrix minus the adjacency;<br>
+[graphSpectrum](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphSpectrum.m): the list of eigenvalues of the Laplacian of the graph;<br>
+[algebraicConnectivity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/algebraicConnectivity.m): the second smallest eigenvalue of the Laplacian of the adjacency matrix of the graph;<br>
+[fiedlerVector](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fiedlerVector.m): the vector corresponding to the second smallest eigenvalue of the Laplacian matrix;<br>
+[graphEnergy](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphEnergy.m):  the sum of the absolute values of (the real components of) the eigenvalues of 
+the adjacency matrix;<br>
 
 <h3>Auxiliary</h3>
 [weightedRandomSample](https://github.com/aeolianine/octave-networks-toolbox/blob/master/weightedRandomSample.m): random sampling from a list with weights;<br>
