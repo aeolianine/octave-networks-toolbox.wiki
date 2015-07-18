@@ -67,6 +67,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [sortNodesByMaxNeighborDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/sortNodesByMaxNeighborDegree.m): sort nodes first by degree, then by the maximum degree of neighboring nodes;<br>
 [closeness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/closeness.m): the inverse of the sum of distances to all other nodes (for every node);<br>
 [nodeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweenness.m): a node metric, proportional to the number of shortest paths going through that node;<br>
+[nodeBetweennessFaster](https://github.com/aeolianine/octave-networks-toolbox/blob/master/nodeBetweennessFaster.m): a faster implementation of node betweenness;<br>
 [edgeBetweenness](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeBetweenness.m): an edge metric, proportional to the number of shortest paths going through an edge;<br>
 [eigenCentrality](https://github.com/aeolianine/octave-networks-toolbox/blob/master/eigenCentrality.m): the eigenvector corresponding to the largest eigenvalue of the adjacency matrix;<br>
 [clustCoeff](https://github.com/aeolianine/octave-networks-toolbox/blob/master/clustCoeff.m): clustering coefficient;<br>
