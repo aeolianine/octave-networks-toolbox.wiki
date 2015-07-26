@@ -10,7 +10,7 @@ Regular toolbox status updates are in the [readme](https://github.com/aeolianine
 
 Below is the current (July 26 2015) version of the functional dependencies. Function A points to function B if function B is called within A.
 
-![Functional interdependency graph.](https://farm1.staticflickr.com/327/19411561724_e9de9fafbf.jpg)
+![Functional interdependency graph.](https://farm1.staticflickr.com/327/19411561724_4d79f8dc21_o.png)
 
 
 <script type="text/javascript">
