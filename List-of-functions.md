@@ -7,8 +7,7 @@
 [adj2inc](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2inc.m): convert an adjacency matrix to an incidence matrix;<br>
 [inc2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2adj.m): convert an incidence matrix to an adjacency matrix;<br>
 [adj2str](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adj2str.m): convert an adjacency matrix to a string (text) graph representation;<br>
-[str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m): convert
-a string (text) graph representation to an adjacency matrix;<br>
+[str2adj](https://github.com/aeolianine/octave-networks-toolbox/blob/master/str2adj.m): convert a string (text) graph representation to an adjacency matrix;<br>
 [adjL2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/adjL2edgeL.m): convert an adjacency list to an edge list;<br>
 [edgeL2adjL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2adjL.m): convert an edge list to an adjacency list;<br>
 [inc2edgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/inc2edgeL.m): convert an incidence matrix to an edge list;<br>
@@ -16,30 +15,32 @@ a string (text) graph representation to an adjacency matrix;<br>
 [edgeL2simple](https://github.com/aeolianine/octave-networks-toolbox/blob/master/edgeL2simple.m): remove self-loops, multi-edges, edge weights and symmetrize to produce a simple graph from a general edge list;<br>
 [symmetrize](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrize.m): symmetrize a square matrix;<br>
 [symmetrizeEdgeL](https://github.com/aeolianine/octave-networks-toolbox/blob/master/symmetrizeEdgeL.m): symmetrize an edge list;<br>
-[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m): adding edges that occur multiple times in an edge list; summing weights;<br>
+[addEdgeWeights](https://github.com/aeolianine/octave-networks-toolbox/blob/master/addEdgeWeights.m): adding the weights of edges that occur multiple times in an edge list; summing weights;<br>
 
 <h3>Basic routines</h3>
 
 [getNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getNodes.m): return the list of nodes for varying graph representations;<br>
 [getEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/getEdges.m): return the list of edges for varying graph representations;<br>
-[numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of vertices/nodes in the network;<br>
-[numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of edges/links in the network;<br>
+[numNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numNodes.m): number of nodes in the network;<br>
+[numEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numEdges.m): number of links in the network;<br>
 [linkDensity](https://github.com/aeolianine/octave-networks-toolbox/blob/master/linkDensity.m): the density of links, i.e. the number of links divided by the number of node pairs;<br>
 [selfLoops](https://github.com/aeolianine/octave-networks-toolbox/blob/master/selfLoops.m): number of edges that start and end at the same node;<br>
 [multiEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/multiEdges.m): number of edges that share origin and destination nodes with another edge; <br>
 [averageDegree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/averageDegree.m): the average number of links per node;<br>
 [numConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnComp.m): find the number of connected components;<br>
 [findConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnComp.m): find the connected components in an undirected graph;<br>
+[findConnCompI](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findConnCompI.m): find the connected component to which a given node belongs to; <br>
 [giantComponent](https://github.com/aeolianine/octave-networks-toolbox/blob/master/giantComponent.m): the largest connected component in a graph;<br>
+[strongConnComp](https://github.com/aeolianine/octave-networks-toolbox/blob/master/strongConnComp.m): support function for the Tarjan algorithm;<br>
 [tarjan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/tarjan.m): find the strongly connected components in a directed graph;<br>
-[graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m): the graph which has edges where the original graph does not and vice versa;<br>
+[graphComplement](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphComplement.m): graph on the same nodes as the original graph, but with inverted edges;<br>
 [graphDual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/graphDual.m): the inverted nodes-edges graph;<br>
 [subgraph](https://github.com/aeolianine/octave-networks-toolbox/blob/master/subgraph.m): return the adjacency matrix of a subgraph, given a subset of nodes;<br>
 [leafNodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafNodes.m): nodes that are adjacent to only one other node;<br>
 [leafEdges](https://github.com/aeolianine/octave-networks-toolbox/blob/master/leafEdges.m): edges that are adjacent to only one other edge;<br>
 [minSpanTree](https://github.com/aeolianine/octave-networks-toolbox/blob/master/minSpanTree.m): minimum spanning tree (Prim's algorithm);<br>
 [DFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/DFS.m): depth-first-search, all shortest paths; <br>
-[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m): breath-first-search tree, walking from a start to a target node;<br>
+[BFS](https://github.com/aeolianine/octave-networks-toolbox/blob/master/BFS.m): breath-first-search tree, given a start and a target node;<br>
 
 <h3>Diagnostic routines</h3>
 
@@ -81,7 +82,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 <h3>Distances</h3>
 
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m): compute distances from a given node to all other nodes in the graph, without remembering the paths;<br>
-[dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m): Dijkstra's algorithm: returns all node pairs shortest distances, with their respective shortest paths;<br>
+[dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m): Dijkstra's algorithm: returns all node pairs' shortest distances, with their respective shortest paths;<br>
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): shortest path algorithm using dynamic programming; returns the minimum weight path length and the route;<br>
 [findAllShortestPaths](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): finding all shortest paths between two nodes, given a graph; <br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m): nodes exactly **k** links away from a given node (not necessarily along the shortest path)<br>
@@ -114,7 +115,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [PriceModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/PriceModel.m): the Price citations growth model;<br>
 [preferentialAttachment](https://github.com/aeolianine/octave-networks-toolbox/blob/master/preferentialAttachment.m): the preferential attachment growth model;<br>
 [exponentialGrowthModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/exponentialGrowthModel.m): build a graph with an exponential degree distribution;<br>
-[masterEquation](https://github.com/aeolianine/octave-networks-toolbox/blob/master/masterEquation.m): a generalized network growth model, based on the in-degree distribution;<br>
+[masterEquationGrowthModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/masterEquationGrowthModel.m): a generalized network growth model, based on the in-degree distribution;<br>
 [newmanGastner](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGastner.m): a spatial distribution growth model;<br>
 [fabrikantModel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/fabrikantModel.m): yet another spatial distribution growth model;<br>
 [DoddsWattsSabel](https://github.com/aeolianine/octave-networks-toolbox/blob/master/DoddsWattsSabel.m): building randomized hierarchies;<br>
@@ -126,7 +127,7 @@ a string (text) graph representation to an adjacency matrix;<br>
 [simpleSpectralPartitioning](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleSpectralPartitioning.m): simple graph partitioning by sorting of the Fiedler vector;<br>
 [newmanGirvan](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanGirvan.m): a community finding algorithm which uses edge betweenness;<br>
 [newmanEigenvectorMethod](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanEigenvectorMethod.m): a community finding algorithm which uses an eigenvector to partition the nodes;<br>
-[newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community ﬁnding algorithm which returns the modularity metric for every possible number of communities;<br>
+[newmanCommFast](https://github.com/aeolianine/octave-networks-toolbox/blob/master/newmanCommFast.m): community finding algorithm which returns the modularity metric for every possible number of communities;<br>
 [modularityMetric](https://github.com/aeolianine/octave-networks-toolbox/blob/master/modularityMetric.m): measure the strength of a given partition of the nodes of a graph;<br>
 [louvainCommunityFinding](https://github.com/aeolianine/octave-networks-toolbox/blob/master/louvainCommunityFinding.m): the first phase of the [Louvain method](https://sites.google.com/site/findcommunities);<br>
 
