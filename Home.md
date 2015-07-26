@@ -6,11 +6,11 @@ The list of all functions currently available is [here](https://github.com/aeoli
 
 For details on functions, algorithms and references see [Functions Manual](https://github.com/aeolianine/octave-networks-toolbox/blob/master/functions_manual.pdf).
 
-Regular toolbox status updates are in the [readme](https://github.com/aeolianine/octave-networks-toolbox/blob/master/README) file. As of January 11 2013, 118 [functions](https://github.com/aeolianine/octave-networks-toolbox/) are available.
+Regular toolbox status updates are in the [readme](https://github.com/aeolianine/octave-networks-toolbox/blob/master/README) file. As of July 26 2015, 122 [functions](https://github.com/aeolianine/octave-networks-toolbox/) are available.
 
-Below is the current (January 11 2013) version of the functional dependencies. Function A points to function B if function B is called within A.
+Below is the current (July 26 2015) version of the functional dependencies. Function A points to function B if function B is called within A.
 
-![Functional interdependency graph.](http://farm9.staticflickr.com/8211/8370609984_0977064ba7_b.jpg)
+![Functional interdependency graph.](https://farm1.staticflickr.com/327/19411561724_e9de9fafbf.jpg)
 
 
 <script type="text/javascript">
