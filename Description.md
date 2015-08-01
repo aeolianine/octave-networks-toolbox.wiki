@@ -1,6 +1,6 @@
 Welcome to the octave-networks-toolbox wiki!
 
-This is a repository of functions relevant to network/graph analysis, adapted for Octave. The code currently runs on GNU Octave Version 3.6.4 with Gnuplot 4.6.
+This is a repository of functions relevant to network/graph analysis, adapted for Octave. The code currently runs on GNU Octave Version 3.8.1 with Gnuplot 4.6.4.
 
 The list of all functions currently available is [here](https://github.com/aeolianine/octave-networks-toolbox/wiki/List-of-functions).
 
@@ -8,9 +8,9 @@ For details on functions, algorithms and references see [Functions Manual](https
 
 Regular toolbox status updates are in the [readme](https://github.com/aeolianine/octave-networks-toolbox/blob/master/README) file. As of July 26 2015, 122 [functions](https://github.com/aeolianine/octave-networks-toolbox/) are available.
 
-Below is the current (July 26 2015) version of the functional dependencies. Function A points to function B if function B is called within A.
+Below is the current (July 26 2015) version of the functional dependencies. Function A points to function B if function A is called within B.
 
-![Functional interdependency graph.](https://farm1.staticflickr.com/327/19411561724_4d79f8dc21_o.png)
+![Functional dependency graph.](https://farm1.staticflickr.com/258/20194502245_22e373ac9a_o.png)
 
 
 <script type="text/javascript">
