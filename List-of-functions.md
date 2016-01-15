@@ -84,7 +84,7 @@
 [simpleDijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/simpleDijkstra.m): compute distances from a given node to all other nodes in the graph, without remembering the paths;<br>
 [dijkstra](https://github.com/aeolianine/octave-networks-toolbox/blob/master/dijkstra.m): Dijkstra's algorithm: returns all node pairs' shortest distances, with their respective shortest paths;<br>
 [shortestPathDP](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): shortest path algorithm using dynamic programming; returns the minimum weight path length and the route;<br>
-[findAllShortestPaths](https://github.com/aeolianine/octave-networks-toolbox/blob/master/shortestPathDP.m): finding all shortest paths between two nodes, given a graph; <br>
+[findAllShortestPaths](https://github.com/aeolianine/octave-networks-toolbox/blob/master/findAllShortestPaths.m): finding all shortest paths between two nodes, given a graph; <br>
 [kneighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kneighbors.m): nodes exactly **k** links away from a given node (not necessarily along the shortest path)<br>
 [kminNeighbors](https://github.com/aeolianine/octave-networks-toolbox/blob/master/kminNeighbors.m): nodes that are minimum **k** links away from a given node;<br>
 [diameter](https://github.com/aeolianine/octave-networks-toolbox/blob/master/diameter.m): the maximum shortest path across all node pairs;<br>
