@@ -99,6 +99,7 @@
 [numConnTriples](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numConnTriples.m): count the number of connected triples in a graph;<br>
 [numCycles](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numCycles.m): calculate the number of independent cycles;<br>
 [cycles3](https://github.com/aeolianine/octave-networks-toolbox/blob/master/cycles3.m): count all cycles of size 3 in the graph;<br>
+[loops3rev2](https://github.com/aeolianine/octave-networks-toolbox/blob/master/loops3rev2.m): find all cycles of size 3, works for directed graphs; <br>
 [cycles4](https://github.com/aeolianine/octave-networks-toolbox/blob/master/cycles4.m): count all cycles of size 4 in the graph;<br>
 [cycle4nodes](https://github.com/aeolianine/octave-networks-toolbox/blob/master/cycle4nodes.m): return all 4-tuples of nodes that form cycles of size 4;<br>
 [numStarMotifs](https://github.com/aeolianine/octave-networks-toolbox/blob/master/numStarMotifs.m): number of k-tuples that form a “star” subgraph, i.e. a hub node with (k−1) spokes;<br>
